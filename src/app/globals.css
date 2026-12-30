@@ -4,12 +4,23 @@
   color-scheme: light dark;
   --bg: #ffffff;
   --ink: #1a1918;
+  --brand: #ff853f;
+  --on-brand: #1a1918;
+  --brand-soft: #ff9f63;
+  --field: #f4f2f0;
+  --muted: #5f5a56;
+  --button: #1a1918;
+  --on-button: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #131312;
     --ink: #f6f4f2;
+    --field: #201f1e;
+    --muted: #b6b2ae;
+    --button: #ffffff;
+    --on-button: #1a1918;
   }
 }
 
@@ -17,4 +28,19 @@
   --color-bg: var(--bg);
   --color-ink: var(--ink);
   --font-sans: var(--font-nunito);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-field: var(--field);
+  --color-muted: var(--muted);
+  --color-button: var(--button);
+  --color-on-button: var(--on-button);
+}
+
+@layer base {
+  input:autofill {
+    box-shadow: inset 0 0 0 100px var(--field);
+    -webkit-text-fill-color: var(--ink);
+    caret-color: var(--ink);
+  }
 }
